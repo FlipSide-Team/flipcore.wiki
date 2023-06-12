@@ -1,1 +1,1 @@
-FlipSide Team's PaperMC fork wiki
+FlipSide Team's core wiki
